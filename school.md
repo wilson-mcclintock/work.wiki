@@ -1,0 +1,1 @@
+i need to focus on school because i play to much games and i need to stop and start writing more stuff and get smarter for 9th grade
